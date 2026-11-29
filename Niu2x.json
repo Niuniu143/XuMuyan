@@ -2,42 +2,42 @@
   "menu_title": "IMMORTAL KING MOD",
   "systems": [
     {
-      "name": "JX-CODMGR",
+      "name": "VOLTEX DELUXE",
       "status": "ONLINE",
       "lib_name": "lib1.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib1.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"       
     },
     {
-      "name": "SHIENHAX MOD",
+      "name": "ASHESZ MOD",
       "status": "ONLINE",
       "lib_name": "lib2.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib2.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
-      "name": "HIGH RAGE MOD",
+      "name": "FADED MOD",
       "status": "ONLINE",
       "lib_name": "lib3.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib3.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
-      "name": "LUKE PREMIUM MOD",
+      "name": "OWLHAX",
       "status": "ONLINE",
       "lib_name": "lib4.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib4.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
-      "name": "KAELEX PREMIUM MOD",
+      "name": "VOLTEX DELUXE",
       "status": "ONLINE",
       "lib_name": "lib5.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib5.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
-      "name": "ARESS MOD",
+      "name": "WHITE CROWN MOD",
       "status": "ONLINE",
       "lib_name": "lib6.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib6.so",
@@ -48,20 +48,6 @@
       "status": "ONLINE",
       "lib_name": "lib7.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib7.so",
-      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
-    },
-    {
-      "name": "ZENO FREE MOD",
-      "status": "ONLINE",
-      "lib_name": "lib8.so",
-      "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib8.so",
-      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
-    },
-    {
-      "name": "VOID MOD",
-      "status": "ONLINE",
-      "lib_name": "lib9.so",
-      "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib9.so",
       "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
     },
     {
