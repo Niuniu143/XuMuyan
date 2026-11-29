@@ -2,6 +2,13 @@
   "menu_title": "IMMORTAL KING MOD",
   "systems": [
     {
+      "name": "TEST",
+      "status": "ONLINE",
+      "lib_name": "lib1.so",
+      "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib1.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"       
+    },
+    {
       "name": "HUMPHREY PREMIUM MOD",
       "status": "ONLINE",
       "lib_name": "lib7.so",
